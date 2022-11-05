@@ -9,7 +9,7 @@ The first step is to have a model. You can make one yourself in a program like [
 
 ![image](https://user-images.githubusercontent.com/45431685/200119616-0518aebd-9674-4684-b714-3bd7e984b8e1.png)
 
-For more complex shapes, such as a tank hull, it is recommended to tesselate the model before exporting. In blender this can be done by using a Triangulate modifier. For best result, set Minimum Vertices to 5. Then hit click the dropdown arrow and Apply.
+For more complex shapes, such as a tank hull, it is recommended to tesselate the model before exporting. In blender this can be done by using a Triangulate modifier. For best result, set Minimum Vertices to 5. Then press Apply.
 
 ![triangulate](https://user-images.githubusercontent.com/45431685/200119730-f9bcaa62-b6f0-4d46-980d-fb6f51dfb597.gif)
 
