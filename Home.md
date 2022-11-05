@@ -4,7 +4,7 @@
 
 ### Wiki Index
 - [Importing Tutorial](https://github.com/ArgoreOfficial/SPETS/wiki/Importing-Tutorial)
-- [Exporting Tutorial](https://github.com/ArgoreOfficial/SPETS/wiki/Exporting-Tutorial)
-- [Advanced Editor Tutorial](https://github.com/ArgoreOfficial/SPETS/wiki/Advanced-Tutorial)
+- [Exporting Tutorial](https://github.com/ArgoreOfficial/SPETS/wiki/Exporting-Tutorial) (wip)
+- [Advanced Editor Tutorial](https://github.com/ArgoreOfficial/SPETS/wiki/Advanced-Tutorial) (wip)
 
 ***
