@@ -23,14 +23,17 @@ Now export the model as a Wavefront(.obj) file. You can uncheck "Materials" as w
 
 Now if you haven't already, [download SPETS](https://github.com/ArgoreOfficial/SPETS/releases/latest/).
 
-Open SPETS.exe and select the Import Model option from the dropdown. Click Load and select your exported .obj file.
+Open SPETS.exe and select "Import from OBJ" from the dropdown. Click Load and select your exported .obj file.
 
-A new window should now have popped up. Select the faction you want to model in, if you're uncertain choose Default. Press Import and wait for it to finish loading. Your model will probably take longer to import depending on the filesize.
+A new window should now have popped up. Select the faction you want to model in, if you're uncertain choose Default. Press Import and wait for it to finish loading. Your model might take longer to import depending on the file size.
 
 ![import](https://user-images.githubusercontent.com/45431685/200120665-fc2d7b2b-57c0-4297-bc91-97dd7e5199cc.gif)
 
 ## Loading the compartment
 
-Now it's time to fire up Sprocket. Simply load the compartment and gaze upon your creation.
+Now it's time to fire up Sprocket. Make sure you're in the correct faction and load the compartment. The model should now have appeared in game, wohoo!
+
+You can now manipulate it as you would any other Freeform tank.
 
 ![load_comp](https://user-images.githubusercontent.com/45431685/200121336-95d45149-c922-4f92-b145-efb5d55d400b.gif)
+
